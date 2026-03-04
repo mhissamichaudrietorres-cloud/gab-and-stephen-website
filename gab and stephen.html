@@ -1,0 +1,264 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHS Journey with Gab & Stephen</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+margin:0;
+font-family:'Montserrat', sans-serif;
+color:white;
+overflow-x:hidden;
+background:linear-gradient(to bottom,#000000,#0f2027,#203a43,#2c5364,#a8edea);
+background-attachment:fixed;
+}
+
+/* Sparkle Animation */
+body::before{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background-image:radial-gradient(white 1px, transparent 1px);
+background-size:50px 50px;
+animation:sparkle 12s linear infinite;
+opacity:0.25;
+pointer-events:none;
+}
+
+@keyframes sparkle{
+from{transform:translateY(0);}
+to{transform:translateY(-400px);}
+}
+
+/* Navigation */
+nav{
+position:fixed;
+width:100%;
+padding:18px;
+text-align:center;
+background:rgba(0,0,0,0.75);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav a{
+color:#00f7ff;
+text-decoration:none;
+margin:0 18px;
+font-weight:700;
+letter-spacing:2px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:white;
+text-shadow:0 0 12px #00f7ff;
+}
+
+/* Headings */
+h1{
+font-family:'Bebas Neue', sans-serif;
+font-size:70px;
+letter-spacing:4px;
+margin-top:120px;
+color:#00f7ff;
+text-shadow:0 0 20px #00f7ff,0 0 40px #00f7ff;
+}
+
+h2{
+font-family:'Bebas Neue', sans-serif;
+font-size:45px;
+letter-spacing:3px;
+margin-bottom:30px;
+color:white;
+text-shadow:0 0 15px #00f7ff;
+}
+
+section{
+padding:120px 10%;
+text-align:center;
+min-height:100vh;
+}
+
+p{
+max-width:950px;
+margin:auto;
+line-height:2;
+font-size:17px;
+}
+
+/* Images */
+img{
+border-radius:15px;
+border:3px solid #00f7ff;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+.profile{
+width:260px;
+height:320px;
+object-fit:cover;
+margin-top:30px;
+}
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+margin:40px 0;
+}
+
+.gallery img{
+width:220px;
+height:220px;
+object-fit:cover;
+transition:0.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+box-shadow:0 0 20px #00f7ff;
+}
+
+/* Music */
+.music-container{
+margin-top:40px;
+cursor:pointer;
+display:inline-block;
+}
+
+.music-container img{
+width:300px;
+height:220px;
+object-fit:cover;
+transition:0.3s;
+}
+
+.music-container img:hover{
+transform:scale(1.05);
+}
+
+audio{
+display:none;
+}
+
+@media(max-width:768px){
+.gallery{
+flex-direction:column;
+align-items:center;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">HOME</a>
+<a href="#gab">GAB</a>
+<a href="#stephen">STEPHEN</a>
+<a href="#grade11">GRADE 11</a>
+<a href="#grade12">GRADE 12</a>
+<a href="#music">MUSIC</a>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+<h1>SHS Journey with Gab & Stephen</h1>
+<p>
+Senior High School was more than just classrooms, quizzes, and report cards — it was a chapter of our lives that shaped who we are becoming. It tested our patience, strengthened our character, and created memories that we will carry long after graduation. It was filled with pressure, growth, friendships, and lessons that no textbook could ever truly teach.
+</p>
+</section>
+
+<!-- GAB JOURNEY -->
+<section id="gab">
+<h2>Gab's Journey</h2>
+<img src="https://imgur.com/051WjRy.jpg" class="profile">
+
+<p>
+For me, Senior High School was a journey of discovering my own strength. When I first entered Grade 11, I felt uncertain and overwhelmed. The subjects were harder, the expectations were higher, and the pressure to succeed felt heavier than I expected. There were nights when I stayed up late finishing requirements, questioning if I was really doing enough. There were moments when I doubted myself, especially during exams or presentations where my confidence felt smaller than my fear.
+
+But slowly, I began to grow. I realized that challenges were not there to break me, but to build me. Every completed requirement, every passed subject, and every mistake I learned from made me stronger. By Grade 12, I was no longer the same person who entered Senior High. I became more resilient, more responsible, and more confident in facing difficulties. Senior High did not just prepare me academically — it shaped me emotionally and mentally into someone ready for the next chapter of life.
+</p>
+</section>
+
+<!-- STEPHEN JOURNEY -->
+<section id="stephen">
+<h2>Stephen's Journey</h2>
+<img src="https://imgur.com/mMqWeZ9.jpg" class="profile">
+
+<p>
+For me, Senior High School was both challenging and unforgettable. Grade 11 felt like stepping into unfamiliar territory. Everything was new — classmates, teachers, expectations. There were moments of excitement, but also moments of doubt. I remember times when I felt exhausted from balancing schoolwork and responsibilities, wondering if I could keep up with everything.
+
+As Grade 12 arrived, the pressure intensified. Research defense, deadlines, and decisions about the future made everything feel serious. There were days when stress felt overwhelming, but I kept pushing forward. Each obstacle became a lesson. Each struggle became proof that I was capable of more than I thought. Senior High taught me discipline, patience, and the importance of perseverance. It shaped me into someone stronger, wiser, and more prepared to face the future.
+</p>
+</section>
+
+<!-- GRADE 11 -->
+<section id="grade11">
+<h2>Grade 11 Experience</h2>
+
+<div class="gallery">
+<img src="https://imgur.com/Y8MxoLJ.jpg">
+<img src="https://imgur.com/h6ZbMke.jpg">
+<img src="https://imgur.com/lRr9DT2.jpg">
+<img src="https://imgur.com/jMVekow.jpg">
+<img src="https://imgur.com/tsW2JKb.jpg">
+<img src="https://imgur.com/qy19hoV.jpg">
+<img src="https://imgur.com/O3F1OZP.jpg">
+</div>
+
+<p>
+Grade 11 was the beginning of everything. It was the year of adjustments — new classmates, new teachers, and higher expectations. There were moments of self-doubt when we felt lost and overwhelmed by the workload. Research drafts, surprise recitations, and sleepless nights became part of our routine. Yet, it was also the year we began discovering our true potential. We learned how to adapt, how to support each other, and how to remain strong even when things felt heavy. It laid the foundation for the growth we would continue to experience in the following year.
+</p>
+
+</section>
+
+<!-- GRADE 12 -->
+<section id="grade12">
+<h2>Grade 12 Experience</h2>
+
+<div class="gallery">
+<img src="https://imgur.com/EBUBaaG.jpg">
+<img src="https://imgur.com/QiNMiJu.jpg">
+<img src="https://imgur.com/igjCEHU.jpg">
+<img src="https://imgur.com/oSlFfg1.jpg">
+<img src="https://imgur.com/Ko9mSBy.jpg">
+<img src="https://imgur.com/Oo7IcsX.jpg">
+<img src="https://imgur.com/MQxb5He.jpg">
+</div>
+
+<p>
+Grade 12 was intense, emotional, and unforgettable. It was the year of capstone projects, research defense, and decisions that would shape our futures. The pressure felt heavier, and the responsibilities felt greater. Yet, it was also the year of victories — finishing major requirements, celebrating achievements, and realizing how far we had come. As graduation approached, every moment became more meaningful. Every photo, every laugh, and every shared struggle turned into memories we will treasure forever. Grade 12 was not just the end of Senior High School — it was proof that we survived, grew, and became better versions of ourselves.
+</p>
+
+</section>
+
+<!-- MUSIC -->
+<section id="music">
+<h2>Click the Image to Play Our Song</h2>
+
+<div class="music-container" onclick="document.getElementById('bgMusic').play()">
+<img src="https://imgur.com/Y8MxoLJ.jpg">
+</div>
+
+<audio id="bgMusic">
+<source src="https://image2url.com/r2/default/audio/1772627527519-ca68fb99-dc7b-4549-8450-35075130c273.mp3" type="audio/mpeg">
+</audio>
+
+</section>
+
+</body>
+</html>
